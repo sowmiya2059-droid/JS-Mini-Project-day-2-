@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Mini project (Day2)</title>
+    <link rel="Sytlesheet" href="Style.css">
+    <style>
+        /*1*/
+      /*  body {
+            background-color: #f0f4ff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }*/
+
+        .box {
+            background: #fff;
+            padding: 25px;
+            width: 350px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background: #4e73df;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+/*2*/
+        .box1 {
+            background: #fff;
+            padding: 25px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        button {
+            background: #4e73df;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+/*3*/
+.container {
+            background: #fff;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #4454d4;
+        }
+
+        label {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4454d4;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2e3ecb;
+        }
+
+        .result {
+            margin-top: 20px;
+            background: #f0f2ff;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .result p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+/*4*/
+.box2 {
+            background: #fff;
+            padding: 25px;
+            width: 340px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4e73df;
+            border: none;
+            color: #fff;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+/*5*/
+  .container1 {
+            background: #fff;
+            width: 350px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4454d4;
+            margin-bottom: 18px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 7px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4454d4;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #3241c8;
+        }
+
+        .result {
+            background: #f3f4ff;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .result p {
+            margin: 6px 0;
+            font-size: 15px;
+        }
+/*6*/
+.container2 {
+            background: #fff;
+            width: 350px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4358d1;
+            margin-bottom: 18px;
+        }
+
+        label {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4358d1;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2f45c0;
+        }
+
+        .result {
+            background: #f3f5ff;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .result p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+    </style>
+
+</head>
+<body>
+<h1>Mini Project 1 : Voting Eligibility System </h1>
+   
+    <div class="box">
+        <h2>Voting Eligibility Checker</h2>
+        <p>Click to check eligibility (result printed in console)</p>
+        <button onclick="checkEligibility()">Check Eligibility</button>
+    </div>
+    
+     <script>
+        function checkEligibility() {
+
+            // Storing input values in variables
+            let citizen = "India"; // Change to test
+            let age = 20;          // Change to test
+
+            // Checking both conditions
+            if (age >= 18 && citizen === "India") {
+                document.write("Eligible to Vote");
+            } else {
+                document.write("Not Eligible to Vote");
+            }
+        }
+    </script><hr>
+
+<h1>Mini Project : 2 Temperature Converter (Weather App)</h1>
+       <div class="box1">
+        <h2>Celsius to Fahrenheit</h2>
+        <p>Click the button to convert temperature</p>
+        <button onclick="convertTemperature()">Convert</button>
+    </div>
+
+    <script>
+        function convertTemperature() {
+
+            // 1. Store temperature in Celsius
+            let celsius = 25; // change value to test
+
+            // 2. Convert Celsius → Fahrenheit
+            let fahrenheit = (celsius * 9/5) + 32;
+
+            // 3. Display result in console
+            document.write("Celsius:", celsius);
+            document.write("Fahrenheit:", fahrenheit);
+        }
+    </script>   <hr>
+
+<h1>Mini Project 3: Discount Calculator (E-Commerce Website) </h1>
+
+   <div class="container">
+        <h2>Discount Calculator</h2>
+
+        <label>Original Price (₹)</label>
+        <input type="number" id="price" placeholder="Enter price">
+
+        <label>Discount (%)</label>
+        <input type="number" id="discount" placeholder="Enter discount %">
+
+        <button onclick="calculateDiscount()">Calculate</button>
+
+        <div class="result" id="output" style="display:none;">
+            <p id="discountAmount"></p>
+            <p id="finalPrice"></p>
+        </div>
+    </div>
+
+    <script>
+        function calculateDiscount() {
+            let price = parseFloat(document.getElementById("price").value);
+            let discount = parseFloat(document.getElementById("discount").value);
+
+            // Validation
+            if (isNaN(price) || isNaN(discount) || price <= 0 || discount < 0) {
+                alert("Please enter valid input values!");
+                return;
+            }
+
+            // Calculate discount amount and final price
+            let discountAmount = (price * discount) / 100;
+            let finalPrice = price - discountAmount;
+
+            // Display results
+            document.getElementById("output").style.display = "block";
+            document.getElementById("discountAmount").innerHTML = 
+                "Discount Amount: ₹" + discountAmount.toFixed(2);
+
+            document.getElementById("finalPrice").innerHTML = 
+                "Final Price: ₹" + finalPrice.toFixed(2);
+        }
+    </script><hr>
+
+<h1>Mini Project 4 : Age Verification System (Signup Page) </h1>
+
+    <div class="box2">
+        <h2>Age Verification</h2>
+        <p>Click the button to check access (result in console)</p>
+        <button onclick="verifyAge()">Check Access</button>
+    </div>
+
+    <script>
+        function verifyAge() {
+
+            // 1. Store user's age
+            let userAge = 17; // Change this value to test
+
+            // 2. Check if user is 18 or older
+            if (userAge >= 18) {
+                document.write("Access Granted");
+            } else {
+                document.write("Access Denied");
+            }
+        }
+    </script><hr>
+  
+<h1>Mini Project 5: Bill Splitter with Tip Calculator</h1>
+
+    <div class="container1">
+        <h2>Restaurant Bill Splitter</h2>
+
+        <label>Total Bill (₹)</label>
+        <input type="number" id="bill" placeholder="Enter total bill">
+
+        <label>Number of People</label>
+        <input type="number" id="people" placeholder="Enter number of friends">
+
+        <label>Tip Percentage (%)</label>
+        <input type="number" id="tip" placeholder="Enter tip %">
+
+        <button onclick="calculateBill()">Calculate</button>
+
+        <div class="result" id="output" style="display:none;">
+            <p id="tipAmount"></p>
+            <p id="totalWithTip"></p>
+            <p id="share"></p>
+        </div>
+    </div>
+
+    <script>
+        function calculateBill() {
+            let bill = parseFloat(document.getElementById("bill").value);
+            let people = parseInt(document.getElementById("people").value);
+            let tip = parseFloat(document.getElementById("tip").value);
+
+            if (isNaN(bill) || isNaN(people) || isNaN(tip) || bill <= 0 || people <= 0 || tip < 0) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+
+            let tipAmount = (bill * tip) / 100;
+            let totalWithTip = bill + tipAmount;
+            let share = totalWithTip / people;
+
+            document.getElementById("output").style.display = "block";
+            document.getElementById("tipAmount").innerHTML = "Tip Amount: ₹" + tipAmount.toFixed(2);
+            document.getElementById("totalWithTip").innerHTML = "Total Bill with Tip: ₹" + totalWithTip.toFixed(2);
+            document.getElementById("share").innerHTML = "Each Person Pays: ₹" + share.toFixed(2);
+        }
+    </script><hr>
+
+<h1>Mini Project 6: BMI Calculator (Body Mass Index)</h1>
+
+   <div class="container2">
+        <h2>BMI Calculator</h2>
+
+        <label>Weight (kg)</label>
+        <input type="number" id="weight" placeholder="Enter weight">
+
+        <label>Height (meters)</label>
+        <input type="number" step="0.01" id="height" placeholder="Enter height">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <div class="result" id="output" style="display:none;">
+            <p id="bmiValue"></p>
+            <p id="bmiCategory"></p>
+        </div>
+    </div>
+
+    <script>
+        function calculateBMI() {
+            let weight = parseFloat(document.getElementById("weight").value);
+            let height = parseFloat(document.getElementById("height").value);
+
+            if (isNaN(weight) || isNaN(height) || weight <= 0 || height <= 0) {
+                alert("Please enter valid values for weight and height!");
+                return;
+            }
+
+            // BMI Formula
+            let bmi = weight / (height * height);
+
+            // Category determination
+            let category = "";
+
+            if (bmi < 18.5) {
+                category = "Underweight";
+            } else if (bmi >= 18.5 && bmi <= 24.9) {
+                category = "Normal";
+            } else if (bmi >= 25 && bmi <= 29.9) {
+                category = "Overweight";
+            } else {
+                category = "Obese";
+            }
+
+            // Display results
+            document.write("output").style.display = "block";
+            document.getElementById("bmiValue").innerHTML = "Your BMI: " + bmi.toFixed(2);
+            document.getElementById("bmiCategory").innerHTML = "Category: " + category;
+        }
+    </script>
+
+</body>
+</html>
